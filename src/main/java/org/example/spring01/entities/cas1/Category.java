@@ -9,7 +9,7 @@ import org.springframework.data.util.Lazy;
 import java.util.ArrayList;
 import java.util.List;
 
-@Entity
+//@Entity
 public class Category {
     @Id
     private Long id;
